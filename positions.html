@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positionsss</title>
+    <style>
+        #container {
+            height: 500px;
+            width: 500px;
+            border: 10px solid rgb(151, 37, 151);
+            position: relative;
+        }
+        #container>*{
+           display: block;
+            border: 1px solid plum;
+            width: 100px;
+            height: 100px;
+        }
+        #box1 {
+            position: relative;
+            left: 200px;
+        }
+        #box2 {
+            position: fixed;
+            background-color: rgb(141, 96, 141);
+            left: 0px;
+            bottom: 0px;
+        }
+        #box3 {
+            position: absolute;
+            top: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Positions</h1>
+    </div>
+    <div id="container">
+        <div id="box1">caixinha 1</div>
+        <div id="box2">caixinha 2</div>
+        <div id="box3">caixinha 3</div>
+        <div id="box4">caixinha 4</div>
+        <div id="box5">caixinha 5</div>
+
+    </div>
+</body>
+</html>
